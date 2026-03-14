@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>
+</head>
+
+<body>
+
+<a-scene fog="type: exponential; color: #000; density: 0.15">
+
+<!-- Player Camera -->
+<a-entity position="0 1.6 0">
+<a-camera></a-camera>
+</a-entity>
+
+<!-- Ground -->
+<a-plane rotation="-90 0 0" width="50" height="50" color="#111"></a-plane>
+
+<!-- Dark Sky -->
+<a-sky color="black"></a-sky>
+
+<!-- Creepy Red Light -->
+<a-light type="point" position="0 5 -5" color="red" intensity="2"></a-light>
+
+<!-- Ghost -->
+<a-sphere id="ghost"
+position="0 1 -8"
+radius="1"
+color="white"
+animation="property: position; to: 0 1 -1; dur: 2500; easing: linear">
+
+</a-sphere>
+</a-sphere>
+
+</a-scene>
+
+</body>
+</html>
